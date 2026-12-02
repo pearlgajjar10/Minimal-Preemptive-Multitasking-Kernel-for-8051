@@ -12,4 +12,4 @@ A bare-metal preemptive multitasking kernel written from scratch in **8051 Assem
 
 ## Repository Contents
 * `MI_SA.a51` — Complete 8051 Assembly source code (boot context forging, Timer 0 ISR scheduler, and Tasks 1–3).
-* `Minimal_Preemptive_Multitasking_Kernel_Report.pdf` — Full technical report including timer/baud calculations, SimulIDE schematic, Keil µVision register/UART simulations, and physical hardware validation photos.
+* `Minimal_Preemptive_Multitasking_Kernel_Report.pdf` — Full technical report including timer/baud calculations, Keil µVision register/UART simulations, and physical hardware validation photos.
