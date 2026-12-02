@@ -11,5 +11,5 @@ A bare-metal preemptive multitasking kernel written from scratch in **8051 Assem
   3. **UART Telemetry Engine (Bank 3):** Uses **Timer 1 (Mode 2, `FDH` reload)** to stream real-time status (`C:<count> OK` / `C:0 FAULT`) at **9600 baud** via `P3.1 (TXD)`.
 
 ## Repository Contents
-* `MI_SA.a51` — Complete 8051 Assembly source code (boot context forging, Timer 0 ISR scheduler, and Tasks 1–3).
-* `Minimal_Preemptive_Multitasking_Kernel_Report.pdf` — Full technical report including timer/baud calculations, Keil µVision register/UART simulations, and physical hardware validation photos.
+* `assembly_code.a51` — Complete 8051 Assembly source code (boot context forging, Timer 0 ISR scheduler, and Tasks 1–3).
+* `project_report.pdf` — Full technical report including timer/baud calculations, Keil µVision register/UART simulations, and physical hardware validation photos.
